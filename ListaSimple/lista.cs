@@ -64,5 +64,7 @@ namespace ListaSimple
             nuevo.Pri = temp;
             return nuevo;
         }
+
+
     }
 }
